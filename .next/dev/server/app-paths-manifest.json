@@ -1,0 +1,15 @@
+{
+  "/admin/page": "app/admin/page.js",
+  "/api/collection/assignable-users/route": "app/api/collection/assignable-users/route.js",
+  "/api/collection/casos/route": "app/api/collection/casos/route.js",
+  "/api/login/route": "app/api/login/route.js",
+  "/api/otp/send/route": "app/api/otp/send/route.js",
+  "/api/otp/verify/route": "app/api/otp/verify/route.js",
+  "/api/reportes/list/route": "app/api/reportes/list/route.js",
+  "/api/reportes/manual/route": "app/api/reportes/manual/route.js",
+  "/api/reportes/schedule/route": "app/api/reportes/schedule/route.js",
+  "/gestion/collection/casos/page": "app/gestion/collection/casos/page.js",
+  "/gestion/page": "app/gestion/page.js",
+  "/gestion/reportes/page": "app/gestion/reportes/page.js",
+  "/page": "app/page.js"
+}
